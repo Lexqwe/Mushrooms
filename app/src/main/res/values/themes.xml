@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Mushrooms" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/green_main</item>
+        <item name="android:statusBarColor">@color/green_main</item>
+        <item name="android:navigationBarColor">@color/green_main</item>
+    </style>
+
+    <style name="Theme.Mushrooms" parent="Base.Theme.Mushrooms" />
+</resources>
